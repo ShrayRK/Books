@@ -58,7 +58,7 @@ app.get("/books", async (req, res) => {
 
 async function readBookByTitle(bookTitle){
     try {
-        const bookByTitle = await Book.find({title: bookTitle})
+        const bookByTitle = await Book.findOne({title: bookTitle})
         return bookByTitle;
     } catch (error) {
         console.log(error)
